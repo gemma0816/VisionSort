@@ -1,0 +1,114 @@
+{
+  "Clean": {
+    "valid": true,
+    "kind": "unknown",
+    "center_mm": 599.6692602387526,
+    "median_mm": 599.99694039687,
+    "coverage": 1.0,
+    "tilt_deg": 0.0036525777699320133,
+    "reason": "candidate",
+    "uv": [
+      160,
+      120
+    ],
+    "xyz_camera_mm": [
+      0.0,
+      0.0,
+      600.0009296925194
+    ],
+    "normal_camera": [
+      -5.130261317162726e-05,
+      3.784232505099627e-05,
+      -0.9999999979680001
+    ],
+    "footprint_px": 8,
+    "clearance_px": 64.0078125
+  },
+  "Center hole": {
+    "valid": true,
+    "kind": "unknown",
+    "center_mm": null,
+    "median_mm": 599.9963611305352,
+    "coverage": 0.9597759277989575,
+    "tilt_deg": 0.003507526798490823,
+    "reason": "candidate",
+    "uv": [
+      156,
+      82
+    ],
+    "xyz_camera_mm": [
+      -5.7142750528588095,
+      -54.285613002158684,
+      599.9988805501749
+    ],
+    "normal_camera": [
+      -4.988864393668146e-05,
+      3.547892591515556e-05,
+      -0.9999999981261849
+    ],
+    "footprint_px": 8,
+    "clearance_px": 26.0
+  },
+  "Reflection": {
+    "valid": true,
+    "kind": "unknown",
+    "center_mm": 1050.0,
+    "median_mm": 600.0723599883752,
+    "coverage": 0.8245545786975803,
+    "tilt_deg": 0.0035500178228381886,
+    "reason": "candidate",
+    "uv": [
+      182,
+      91
+    ],
+    "xyz_camera_mm": [
+      31.428491020313615,
+      -41.42846543586795,
+      599.9984649332599
+    ],
+    "normal_camera": [
+      -4.549649369044421e-05,
+      4.206005960227994e-05,
+      -0.9999999980805102
+    ],
+    "footprint_px": 8,
+    "clearance_px": 27.58622932434082
+  },
+  "Occlusion": {
+    "valid": false,
+    "kind": "unknown",
+    "center_mm": 450.0,
+    "median_mm": 450.0,
+    "reason": "mixed_depth"
+  },
+  "Cone": {
+    "valid": false,
+    "kind": "cone",
+    "center_mm": 530.0,
+    "reason": "cone_no_flat_top"
+  },
+  "Tilt": {
+    "valid": false,
+    "kind": "unknown",
+    "center_mm": 600.0,
+    "median_mm": 600.0,
+    "coverage": 1.0,
+    "tilt_deg": 24.22774531795411,
+    "reason": "tilted"
+  },
+  "Narrow": {
+    "valid": false,
+    "kind": "unknown",
+    "center_mm": 599.9196131374642,
+    "median_mm": 599.9889813193466,
+    "coverage": 1.0,
+    "tilt_deg": 0.15589424910874802,
+    "reason": "insufficient_contact"
+  },
+  "No depth": {
+    "valid": false,
+    "kind": "unknown",
+    "center_mm": null,
+    "reason": "missing_depth"
+  }
+}
